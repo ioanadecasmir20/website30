@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b0f1a" />
+  <meta name="description" content="Red Security London provides professional security services across the UK — static guarding, events, mobile patrols, and CCTV monitoring." />
+
+  <title>Red Security London | Security Services Across the UK</title>
+
+  <!-- Favicon (store in /images) -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="images/favicon.svg" />
+
+  <link rel="preload" href="images/logo.png" as="image" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="#top" aria-label="Red Security London home">
+          <img src="images/logo.png" alt="Red Security London logo" />
+          <div>
+            <div class="name">RED SECURITY</div>
+            <div class="tag">LONDON • UK Coverage</div>
+          </div>
+        </a>
+
+        <div class="navlinks" role="navigation">
+          <a data-link href="#about">About</a>
+          <a data-link href="#services">Services</a>
+          <a data-link href="#vacancies">Vacancies</a>
+          <a data-link href="#contact">Contact</a>
+        </div>
+
+        <div class="cta">
+          <a class="button" href="mailto:info@redsecuritylondon.co.uk?subject=Security%20enquiry">Email</a>
+          <a class="button primary" href="#contact">Get a quote</a>
+          <button id="burger" class="burger" aria-label="Open menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <div id="mobilepanel" class="mobilepanel" hidden>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#vacancies">Vacancies</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="heroGrid">
+          <div class="heroCard reveal">
+            <div class="kicker">
+              <span class="pill">Rapid deployment</span>
+              <span>Trusted support, clear reporting</span>
+            </div>
+
+            <h1>Security that looks sharp — and works even sharper.</h1>
+            <p class="lead">
+              <strong>Red Security London</strong> provides flexible security cover across the UK for businesses,
+              venues, and events. From day-to-day guarding to peak-night deployments, we keep people,
+              property, and reputations protected.
+            </p>
+
+            <div class="heroActions">
+              <a class="button primary" href="#contact">Request a quote</a>
+              <a class="button" href="#services">View services</a>
+              <a class="button" href="#vacancies">Join the team</a>
+            </div>
+
+            <div class="badges" aria-label="Highlights">
+              <div class="badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2l7 4v6c0 5-3 9-7 10-4-1-7-5-7-10V6l7-4z"/>
+                  <path d="M9 12l2 2 4-5"/>
+                </svg>
+                <span>Role-appropriate vetting & compliance</span>
+              </div>
+              <div class="badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 1v22M1 12h22"/>
+                  <path d="M5 5l14 14M19 5L5 19"/>
+                </svg>
+                <span>24/7 availability</span>
+              </div>
+              <div class="badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 10l9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V10z"/>
+                  <path d="M9 22V12h6v10"/>
+                </svg>
+                <span>London base, nationwide coverage</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="heroAside reveal" aria-label="Quick facts">
+            <div class="heroAsideHeader">
+              <div>
+                <div class="asideTitle">Operational snapshot</div>
+                <div class="jobMeta">A modern security partner</div>
+              </div>
+              <span class="chip">UK-wide</span>
+            </div>
+
+            <div class="heroAsideBody">
+              <div class="metricGrid">
+                <div class="metric">
+                  <div class="n" data-counter>Fast</div>
+                  <div class="t">Quote turnaround and scalable staffing</div>
+                </div>
+                <div class="metric">
+                  <div class="n" data-counter>24/7</div>
+                  <div class="t">Day, night & weekend coverage</div>
+                </div>
+                <div class="metric">
+                  <div class="n" data-counter>Clear</div>
+                  <div class="t">Incident notes and handover updates</div>
+                </div>
+                <div class="metric">
+                  <div class="n" data-counter>Flexible</div>
+                  <div class="t">Short-notice and planned deployments</div>
+                </div>
+              </div>
+
+              <p class="hint" style="margin-top:12px">
+                Need something specific (e.g., door supervision, CCTV, patrols, or event teams)? Tell us your
+                site, dates, and risk profile — we’ll build the right cover.
+              </p>
+            </div>
+
+            <img class="skyline" src="images/london-line.svg" alt="" />
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <div>
+            <h2>About the company</h2>
+            <p class="sub">
+              We combine professional presentation with calm, practical action. Our teams focus on prevention,
+              early intervention, and clear communication — helping you run safely without disrupting the experience.
+            </p>
+          </div>
+          <a class="button" href="#contact">Talk to us</a>
+        </div>
+
+        <div class="split">
+          <div class="panel reveal">
+            <h3>How we work</h3>
+            <ul>
+              <li>We scope your needs properly: venue, footfall, risk, operating hours, and constraints.</li>
+              <li>We deploy the right people for the role (e.g., front-of-house presence, patrols, control room).</li>
+              <li>We maintain professional standards: punctuality, uniform, clear radios, and proper handover.</li>
+              <li>We keep you informed: incident notes, updates, and practical recommendations.</li>
+            </ul>
+          </div>
+
+          <div class="panel reveal">
+            <h3>Where we help</h3>
+            <ul>
+              <li>Retail and commercial sites</li>
+              <li>Construction and logistics</li>
+              <li>Hospitality, bars, and late venues</li>
+              <li>Corporate events and private functions</li>
+              <li>Temporary cover and short-notice relief</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <div>
+            <h2>Services</h2>
+            <p class="sub">
+              Choose a single service or mix-and-match a full package. We can support one-off events or ongoing contracts.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid3">
+          <article class="card reveal">
+            <div class="cardTop">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2l7 4v6c0 5-3 9-7 10-4-1-7-5-7-10V6l7-4z"/>
+                  <path d="M9 12l2 2 4-5"/>
+                </svg>
+              </div>
+              <span class="tag">On-site</span>
+            </div>
+            <h3>Static guarding</h3>
+            <p>Visible deterrence, access control, patrols, and incident handling for offices, retail, construction, and more.</p>
+            <div class="tags">
+              <span class="tag">Front desk</span>
+              <span class="tag">Access control</span>
+              <span class="tag">Patrols</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="cardTop">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 12s3-7 9-7 9 7 9 7-3 7-9 7-9-7-9-7z"/>
+                  <path d="M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+                </svg>
+              </div>
+              <span class="tag">Control</span>
+            </div>
+            <h3>CCTV & monitoring</h3>
+            <p>Proactive observation, reporting, and escalation support for control rooms and monitored sites.</p>
+            <div class="tags">
+              <span class="tag">Observation</span>
+              <span class="tag">Reporting</span>
+              <span class="tag">Escalation</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="cardTop">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19V9a2 2 0 0 1 2-2h2"/>
+                  <path d="M20 19V9a2 2 0 0 0-2-2h-2"/>
+                  <path d="M8 7a4 4 0 0 1 8 0v12"/>
+                </svg>
+              </div>
+              <span class="tag">Events</span>
+            </div>
+            <h3>Door supervision</h3>
+            <p>Professional entry management, ID checks, queue control, and customer-focused safety in busy environments.</p>
+            <div class="tags">
+              <span class="tag">Entry control</span>
+              <span class="tag">Queue management</span>
+              <span class="tag">Customer care</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="cardTop">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+                  <path d="M12 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
+                </svg>
+              </div>
+              <span class="tag">Mobile</span>
+            </div>
+            <h3>Mobile patrols</h3>
+            <p>Scheduled checks, perimeter walks, lock-ups and unlocks, and rapid response support for sites with changing needs.</p>
+            <div class="tags">
+              <span class="tag">Keyholding*</span>
+              <span class="tag">Perimeter</span>
+              <span class="tag">Checks</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="cardTop">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v6"/>
+                  <path d="M5 8l7 4 7-4"/>
+                  <path d="M5 8v8l7 4 7-4V8"/>
+                </svg>
+              </div>
+              <span class="tag">Support</span>
+            </div>
+            <h3>Event teams</h3>
+            <p>Stewarding, bag checks, flow control, VIP areas, and back-of-house coverage for smooth, safe delivery.</p>
+            <div class="tags">
+              <span class="tag">Crowd flow</span>
+              <span class="tag">Search</span>
+              <span class="tag">VIP</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="cardTop">
+              <div class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16v16H4z"/>
+                  <path d="M4 9h16"/>
+                  <path d="M9 20V9"/>
+                </svg>
+              </div>
+              <span class="tag">Consult</span>
+            </div>
+            <h3>Site setup & procedures</h3>
+            <p>Practical advice on access routes, visitor systems, incident logs, radio comms, and shift handover.</p>
+            <div class="tags">
+              <span class="tag">Handover</span>
+              <span class="tag">Comms</span>
+              <span class="tag">Logs</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="hint reveal" style="margin-top:12px">
+          *Keyholding and specialist services can be discussed and confirmed during scoping.
+        </p>
+      </div>
+    </section>
+
+    <!-- VACANCIES -->
+    <section class="section" id="vacancies">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <div>
+            <h2>Vacancies</h2>
+            <p class="sub">
+              We’re always keen to meet reliable, professional people. If you’ve got strong communication skills and a calm approach, get in touch.
+            </p>
+          </div>
+          <a class="button primary" href="mailto:info@redsecuritylondon.co.uk?subject=Job%20application%20—%20Red%20Security%20London">Apply by email</a>
+        </div>
+
+        <div class="jobs">
+          <div class="panel job reveal">
+            <div class="jobHead">
+              <div class="jobTitle">Door Supervisor (DS)</div>
+              <div class="jobMeta">Evenings & weekends • London + travel</div>
+            </div>
+            <p>Front-of-house presence, queue management, customer care, and incident support in busy venues/events.</p>
+            <div class="tags">
+              <span class="tag">Customer-facing</span>
+              <span class="tag">Radio comms</span>
+              <span class="tag">Teamwork</span>
+            </div>
+            <a class="button" href="mailto:info@redsecuritylondon.co.uk?subject=Application%20—%20Door%20Supervisor&body=Hello%20Red%20Security%20London%2C%0A%0AI%E2%80%99d%20like%20to%20apply%20for%20the%20Door%20Supervisor%20role.%0A%0AName%3A%0ALocation%3A%0ASIA%20licence%20(if%20applicable)%3A%0AExperience%3A%0AAvailability%3A%0A%0ACV%20attached.%0A">Apply</a>
+          </div>
+
+          <div class="panel job reveal">
+            <div class="jobHead">
+              <div class="jobTitle">Security Officer (Static)</div>
+              <div class="jobMeta">Days or nights • UK-wide</div>
+            </div>
+            <p>Access control, patrols, logs, and professional site support. Ideal for commercial and construction environments.</p>
+            <div class="tags">
+              <span class="tag">Punctual</span>
+              <span class="tag">Reporting</span>
+              <span class="tag">Professional presence</span>
+            </div>
+            <a class="button" href="mailto:info@redsecuritylondon.co.uk?subject=Application%20—%20Security%20Officer&body=Hello%20Red%20Security%20London%2C%0A%0AI%E2%80%99d%20like%20to%20apply%20for%20the%20Security%20Officer%20role.%0A%0AName%3A%0ALocation%3A%0AExperience%3A%0AAvailability%3A%0A%0ACV%20attached.%0A">Apply</a>
+          </div>
+
+          <div class="panel job reveal">
+            <div class="jobHead">
+              <div class="jobTitle">CCTV / Control Room Operator</div>
+              <div class="jobMeta">Shift work • UK sites</div>
+            </div>
+            <p>Observation, incident reporting, escalation, and coordination. Strong attention to detail is essential.</p>
+            <div class="tags">
+              <span class="tag">Detail-focused</span>
+              <span class="tag">Calm under pressure</span>
+              <span class="tag">Documentation</span>
+            </div>
+            <a class="button" href="mailto:info@redsecuritylondon.co.uk?subject=Application%20—%20CCTV%20Operator&body=Hello%20Red%20Security%20London%2C%0A%0AI%E2%80%99d%20like%20to%20apply%20for%20the%20CCTV%20Operator%20role.%0A%0AName%3A%0ALocation%3A%0AExperience%3A%0AAvailability%3A%0A%0ACV%20attached.%0A">Apply</a>
+          </div>
+
+          <div class="panel job reveal">
+            <div class="jobHead">
+              <div class="jobTitle">Event Steward / Response Team</div>
+              <div class="jobMeta">Seasonal peaks • UK-wide</div>
+            </div>
+            <p>Support with crowd flow, checks, guidance, and safety messaging. Good communication and confidence required.</p>
+            <div class="tags">
+              <span class="tag">Events</span>
+              <span class="tag">Public-facing</span>
+              <span class="tag">Flexible</span>
+            </div>
+            <a class="button" href="mailto:info@redsecuritylondon.co.uk?subject=Application%20—%20Event%20Team&body=Hello%20Red%20Security%20London%2C%0A%0AI%E2%80%99d%20like%20to%20apply%20for%20Event%20Team%20work.%0A%0AName%3A%0ALocation%3A%0AExperience%3A%0AAvailability%3A%0A%0ACV%20attached.%0A">Apply</a>
+          </div>
+        </div>
+
+        <p class="hint reveal" style="margin-top:12px">
+          Send your CV and availability to <strong>info@redsecuritylondon.co.uk</strong>. If you have certifications, include them in your email.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="sectionHead reveal">
+          <div>
+            <h2>Contact</h2>
+            <p class="sub">Tell us what you need and we’ll come back with options. Prefer email? Use <strong>info@redsecuritylondon.co.uk</strong>.</p>
+          </div>
+        </div>
+
+        <div class="contactWrap">
+          <div class="panel reveal">
+            <h3>Enquiry form</h3>
+            <p class="hint">This form opens your email app with a prefilled message (no website backend needed).</p>
+
+            <form id="enquiryForm" class="form" novalidate>
+              <div class="grid2">
+                <div class="field">
+                  <label for="name">Full name *</label>
+                  <input id="name" name="name" autocomplete="name" placeholder="Your name" required />
+                </div>
+                <div class="field">
+                  <label for="email">Email *</label>
+                  <input id="email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required />
+                </div>
+              </div>
+
+              <div class="grid2">
+                <div class="field">
+                  <label for="phone">Phone (optional)</label>
+                  <input id="phone" name="phone" autocomplete="tel" placeholder="+44 ..." />
+                </div>
+                <div class="field">
+                  <label for="service">Service</label>
+                  <select id="service" name="service">
+                    <option value="General enquiry">General enquiry</option>
+                    <option value="Static guarding">Static guarding</option>
+                    <option value="Door supervision">Door supervision</option>
+                    <option value="CCTV & monitoring">CCTV & monitoring</option>
+                    <option value="Mobile patrols">Mobile patrols</option>
+                    <option value="Event teams">Event teams</option>
+                    <option value="Site setup & procedures">Site setup & procedures</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" placeholder="Dates, location, hours, number of staff needed, and any risks/requirements..." required></textarea>
+              </div>
+
+              <div class="checkbox">
+                <input id="consent" type="checkbox" required />
+                <div>
+                  I consent to being contacted about this enquiry. <span class="hint">We only use your details to reply.</span>
+                </div>
+              </div>
+
+              <div class="inline">
+                <button class="button primary" type="submit">Send enquiry</button>
+                <a class="button" href="mailto:info@redsecuritylondon.co.uk?subject=Security%20enquiry%20—%20Red%20Security%20London">Email instead</a>
+              </div>
+            </form>
+          </div>
+
+          <div class="panel reveal">
+            <h3>Quick contact</h3>
+            <p class="hint">
+              Email: <a href="mailto:info@redsecuritylondon.co.uk">info@redsecuritylondon.co.uk</a><br/>
+              Coverage: United Kingdom (London base + nationwide support)
+            </p>
+
+            <div class="card" style="margin-top:12px">
+              <h3 style="margin-top:0">What to include for a quote</h3>
+              <p style="margin-bottom:10px">If you can, send:</p>
+              <div class="tags">
+                <span class="tag">Site address / postcode</span>
+                <span class="tag">Dates & hours</span>
+                <span class="tag">Expected footfall</span>
+                <span class="tag">Type of venue</span>
+                <span class="tag">Any special risks</span>
+              </div>
+              <p class="hint" style="margin-top:10px">We’ll reply with a clear plan and staffing options.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div>
+          <strong>Red Security London</strong><br/>
+          <span>Security services across the UK</span>
+        </div>
+
+        <div class="miniLinks">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#vacancies">Vacancies</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div>
+          <span>© <span id="year"></span> Red Security London</span>
+        </div>
+      </div>
+
+      <p class="hint" style="margin-top:10px">
+        Note: This website is a template. Update any compliance statements and business details to match your contracts and policies.
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+
+  <!-- Optional structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Red Security London",
+    "url": "",
+    "email": "info@redsecuritylondon.co.uk",
+    "areaServed": "United Kingdom",
+    "description": "Security services across the UK: static guarding, events, mobile patrols, and CCTV monitoring."
+  }
+  </script>
+</body>
+</html>
